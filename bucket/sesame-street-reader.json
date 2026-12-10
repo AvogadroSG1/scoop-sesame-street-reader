@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Find the lines that make your technical docs hard to read: Cognitive Load Metrics for Markdown prose.",
     "homepage": "https://github.com/AvogadroSG1/sesame-street-reader",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AvogadroSG1/sesame-street-reader/releases/download/v0.2.0/sesame-street-reader_windows_amd64.zip",
-            "hash": "107811cb732a9da86a66fb93c2705f39259ab3f53d3966fbdfb3ad4e9c7c5fa1"
+            "url": "https://github.com/AvogadroSG1/sesame-street-reader/releases/download/v0.2.1/sesame-street-reader_windows_amd64.zip",
+            "hash": "12c4eb40cb1cc8da22a42ffca9bb27ea27720174de9820631b478c454fb5a06a"
         }
     },
     "bin": "sesame-street-reader.exe",
